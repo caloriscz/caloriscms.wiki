@@ -17,3 +17,9 @@ Events calendar
 `<div class="calendar">`
 `{control eventsCalendar}`
 `</div>`
+
+Newsletter
+
+`            <div class="newsletter">
+                {control newsletterForm}
+            </div>`
