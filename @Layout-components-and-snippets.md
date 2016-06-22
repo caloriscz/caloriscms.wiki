@@ -69,3 +69,9 @@ Top navigation menu:
         </nav>
 </div>
 ```
+
+Facebook social:
+
+```
+{control socialFacebook, 'share'}
+```
