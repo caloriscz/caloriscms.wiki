@@ -51,3 +51,21 @@ Cart row:
         </div>
     </div>
 ```
+
+Top navigation menu:
+
+```
+    <div class="container">
+        <nav class="navbar navbar-default top-nav navbar-0-space">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
+                        data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                    menu <i class="fa fa-bars"></i>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                {control navbarMenu, 1}
+            </div>
+        </nav>
+</div>
+```
