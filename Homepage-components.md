@@ -18,8 +18,14 @@ Events calendar
 `{control eventsCalendar}`
 `</div>`
 
-Newsletter
+Newsletter:
 
 `            <div class="newsletter">
                 {control newsletterForm}
             </div>`
+
+Carousel Box:
+
+`<div class="container">
+    {control carouselBox}
+</div>`
