@@ -16,29 +16,34 @@ Products on homepage:
 
 Events calendar
 
-`<div class="calendar">`
-
-`{control eventsCalendar}`
-`</div>`
+``` calendar
+<div class="calendar">
+{control eventsCalendar}`
+</div>
+```
 
 Newsletter:
 
-`            <div class="newsletter">
-                {control newsletterForm}
-            </div>`
-
+``` newsletter
+<div class="newsletter">
+{control newsletterForm}
+</div>
+```
 Carousel Box:
 
-`<div class="container">
+```
+<div class="container">
     {control carouselBox}
-</div>`
-
+</div>
+```
 Blog:
 
-`<div class="blog">
+```
+<div class="blog">
     <h2><a n:href=":Front:Blog:default">Blog</a> 
     <a n:href=":Api:Blog:default" class="pull-right"><i class="fa fa-rss-square"></i></a>
     </h2>
 
     {control blogPreview}
-</div>`
+</div>
+```
