@@ -1,6 +1,7 @@
 Products on homepage:
 
-```<div class="container">
+``` code
+<div class="container">
     {if $settings['store:enabled'] == 1}
         <div class="row">
             {foreach $store as $item}
@@ -10,7 +11,8 @@ Products on homepage:
             {/foreach}
         </div>
     {/if}
-</div>```
+</div>
+```
 
 Events calendar
 
