@@ -29,3 +29,13 @@ Carousel Box:
 `<div class="container">
     {control carouselBox}
 </div>`
+
+Blog:
+
+`<div class="blog">
+<h2><a n:href=":Front:Blog:default">Blog</a> 
+<a n:href=":Api:Blog:default" class="pull-right"><i class="fa fa-rss-square"></i></a>
+</h2>
+
+{control blogPreview}
+</div>`
