@@ -11,3 +11,6 @@ Products on homepage:
         </div>
     {/if}
 </div>`
+
+Events calendar
+`{control eventsCalendar}`
