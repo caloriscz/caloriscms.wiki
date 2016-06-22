@@ -1,12 +1,12 @@
 Products on homepage:
-`<div class="container">`
-    `{if $settings['store:enabled'] == 1}`
-        `<div class="row">`
-            `{foreach $store as $item}`
-                `<div class="col-tn-12 col-xs-6 col-md-3">`
-                    `{control product $item}`
-                `</div>`
-            `{/foreach}`
-        `</div>`
-    `{/if}`
-`</div>`
+`<div class="container">
+    {if $settings['store:enabled'] == 1}
+        <div class="row">
+            {foreach $store as $item}
+                <div class="col-tn-12 col-xs-6 col-md-3">
+                    {control product $item}
+                </div>
+            {/foreach}
+        </div>
+    {/if}
+</div>`
