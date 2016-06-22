@@ -15,6 +15,7 @@ Products on homepage:
 Events calendar
 
 `<div class="calendar">`
+
 `{control eventsCalendar}`
 `</div>`
 
