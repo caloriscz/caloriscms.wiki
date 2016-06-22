@@ -11,3 +11,43 @@ User login:
                     {/if}
 </ul>
 ```
+
+Language Box:
+
+```
+<div class="lang-box">
+                <ul class="nav nav-pills navbar-right">
+                    <li{if $langSelected == 'cs'} class="active"{/if}>
+                        <a n:href="this, locale => cs, (expand) $args">cs</a></li>
+                    <li{if $langSelected == 'en'} class="active"{/if}>
+                        <a n:href="this, locale => en, (expand) $args">en</a></li>
+                </ul>
+</div>
+```
+
+Cart row:
+
+```
+    <div class="container">
+        <div class="navbar yamm">
+            <div class="col-md-6 text-left">
+                {control search}
+            </div>
+            <div class="col-md-6" style="padding-left: 0;">
+                <ul class="nav navbar-nav navbar-right" style="padding: 0;">
+                    <li class="dropdown">
+                        {control cartBox}
+                        <ul class="dropdown-menu" style="padding: 0;">
+                            <li style="padding: 0;">
+                                <div class="yamm-content">
+                                    <i class="fa fa-cart"></i>
+                                    {control cartList 'mini'}
+                                </div>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+```
