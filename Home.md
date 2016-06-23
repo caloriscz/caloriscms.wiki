@@ -1,1 +1,1 @@
-Welcome to the caloriscms wiki!
+[Welcome to the caloriscms wiki!](Homepage-components)
