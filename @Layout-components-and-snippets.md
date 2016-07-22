@@ -75,3 +75,11 @@ Facebook social:
 ```
 {control socialFacebook, 'share'}
 ```
+
+Social networks: Facebook
+
+You can choose page, like or share as a parameter
+
+```
+{control socialFacebook, 'parameter'}
+```
