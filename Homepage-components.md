@@ -18,7 +18,7 @@ Events calendar
 
 ``` calendar
 <div class="calendar">
-{control eventsCalendar}`
+{control eventsCalendar}
 </div>
 ```
 
